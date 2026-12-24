@@ -152,7 +152,7 @@ Rarely, and only with strong evidence (medical emergency, flight cancellation wi
 | Developer | lapnito.cz s.r.o. |
 | Facts checked on | 2026-12-22 |
 
-More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
+More: [GitLab mirror](https://gitlab.com/lapnitocorp/schengen-90-180-counter-visa-tracker) · [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
 
 ## Sources and further reading
 
